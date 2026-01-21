@@ -1,0 +1,1 @@
+/mingw64/bin/c++.exe -Wl,--enable-auto-import CMakeFiles/dcmst.dir/main.cpp.o CMakeFiles/dcmst.dir/grafo.cpp.o CMakeFiles/dcmst.dir/util.cpp.o CMakeFiles/dcmst.dir/construtivo.cpp.o CMakeFiles/dcmst.dir/algoritmos.cpp.o -o dcmst.exe -Wl,--out-implib,libdcmst.dll.a -Wl,--major-image-version,0,--minor-image-version,0

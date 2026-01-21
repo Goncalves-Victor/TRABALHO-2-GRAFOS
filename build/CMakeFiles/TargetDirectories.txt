@@ -1,0 +1,3 @@
+/c/CODE/TRABALHO/build/CMakeFiles/dcmst.dir
+/c/CODE/TRABALHO/build/CMakeFiles/edit_cache.dir
+/c/CODE/TRABALHO/build/CMakeFiles/rebuild_cache.dir
